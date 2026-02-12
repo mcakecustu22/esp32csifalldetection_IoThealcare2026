@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+PyQt5
+pyqtgraph
+pyserial
+scikit-learn
+joblib
+librosa
+requests
+matplotlib
+seaborn

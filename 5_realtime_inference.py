@@ -24,12 +24,12 @@ warnings.filterwarnings("ignore")
 # ==========================================
 # ⚙️ CONFIGURATION
 # ==========================================
-SERIAL_PORT = '/dev/ttyACM0' 
+SERIAL_PORT = 'your port' 
 BAUD_RATE = 921600
 
 # ----- LINE CONFIG -----
-LINE_ACCESS_TOKEN = "y+LE2385S0IDDKkYvRtd6TeTtN8rVkJ5VhF9eqDO9u2GSYFqdiDe3dw1KBkryrs5myFoRjgnNUe6/aISEpnSYV7a3W8+rN2PqSUS0veHPrVmk8DmuPIigedPgY4Rq4fwdZPLjd2YEE0oHgMJplAS4AdB04t89/1O/w1cDnyilFU="
-LINE_USER_ID = "U5c54d8c55d6d43e17971cd50e0036499"
+LINE_ACCESS_TOKEN = "your line token"
+LINE_USER_ID = "your line id"
 
 # ----- AI Parameters -----
 WINDOW_SIZE = 50

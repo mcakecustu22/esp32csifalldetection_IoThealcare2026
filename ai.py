@@ -21,7 +21,7 @@ warnings.filterwarnings("ignore")
 # ==========================================
 # ⚙️ CONFIGURATION
 # ==========================================
-SERIAL_PORT = '/dev/ttyACM0' 
+SERIAL_PORT = 'your port' 
 BAUD_RATE = 921600
 
 # ----- AI Parameters -----

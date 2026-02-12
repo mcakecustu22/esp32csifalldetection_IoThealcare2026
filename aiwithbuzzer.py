@@ -8,17 +8,12 @@ import pandas as pd
 import joblib
 import pyqtgraph as pg
 import warnings
-import librosa # <--- เพิ่ม librosa สำหรับ MFCC
+import librosa 
 
-import requests # <--- อย่าลืม pip install requests
+import requests 
 import json
 from datetime import datetime
 
-
-
-LINE_ACCESS_TOKEN = "y+LE2385S0IDDKkYvRtd6TeTtN8rVkJ5VhF9eqDO9u2GSYFqdiDe3dw1KBkryrs5myFoRjgnNUe6/aISEpnSYV7a3W8+rN2PqSUS0veHPrVmk8DmuPIigedPgY4Rq4fwdZPLjd2YEE0oHgMJplAS4AdB04t89/1O/w1cDnyilFU="
-
-USER_ID = "U5c54d8c55d6d43e17971cd50e0036499"
 
 from PyQt5.QtWidgets import (QApplication, QWidget, QVBoxLayout, QHBoxLayout, 
                              QPushButton, QLabel, QProgressBar)
@@ -31,8 +26,13 @@ warnings.filterwarnings("ignore")
 # ==========================================
 # ⚙️ CONFIGURATION
 # ==========================================
-SERIAL_PORT = '/dev/ttyACM0' 
+SERIAL_PORT = 'your port' 
 BAUD_RATE = 921600
+
+# ----- LINE CONFIG -----
+LINE_ACCESS_TOKEN = "ypur line token"
+LINE_USER_ID = "your line id"
+
 
 # ----- AI Parameters -----
 WINDOW_SIZE = 50
